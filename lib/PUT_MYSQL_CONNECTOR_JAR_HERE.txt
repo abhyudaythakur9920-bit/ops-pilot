@@ -1,0 +1,4 @@
+Download MySQL Connector/J (Platform Independent, ZIP) from
+https://dev.mysql.com/downloads/connector/j/
+Extract it and copy the file mysql-connector-j-x.x.x.jar into THIS folder.
+You can delete this text file afterwards.

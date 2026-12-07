@@ -1,0 +1,14 @@
+# Compiled Java output
+out/
+bin/
+*.class
+
+# Runtime logs and generated reports (keep folders via .gitkeep)
+logs/*
+!logs/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# OS files
+Thumbs.db
+.DS_Store

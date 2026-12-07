@@ -1,0 +1,6 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "type": "java", "name": "OpsPilot", "request": "launch", "mainClass": "opspilot.Main", "console": "integratedTerminal" }
+  ]
+}
